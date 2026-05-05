@@ -1,10 +1,12 @@
-const CACHE_NAME = "flags-for-kids-v1";
+const CACHE_NAME = "flags-for-kids-v2";
 const STATIC_ASSETS = [
   "/",
   "/slideshow",
+  "/locate",
   "/about",
   "/manifest.json",
   "/favicon.svg",
+  "/data/countries-110m.json",
 ];
 
 // Install: cache static assets

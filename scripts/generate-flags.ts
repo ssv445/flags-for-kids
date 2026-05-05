@@ -23,6 +23,11 @@ interface RestCountry {
   };
 }
 
+interface IsoLocatableEntry {
+  isoNumeric: string;
+  repPoint: [number, number];
+}
+
 interface Flag {
   code: string;
   name: string;
@@ -33,6 +38,9 @@ interface Flag {
   population?: number;
   area?: number;
   languages?: string[];
+  isoNumeric?: string;
+  locatable?: boolean;
+  repPoint?: [number, number];
 }
 
 // Predefined colors for each country flag (curated list)
@@ -361,6 +369,14 @@ function normalizeContinent(continents: string[]): string {
 }
 
 async function generateFlags(): Promise<void> {
+  const isoMapPath = path.join(process.cwd(), "data/iso-locatable.json");
+  let isoMap: Record<string, IsoLocatableEntry> = {};
+  if (fs.existsSync(isoMapPath)) {
+    isoMap = JSON.parse(fs.readFileSync(isoMapPath, "utf-8"));
+  } else {
+    console.warn("[generate-flags] data/iso-locatable.json missing — run scripts/build-iso-map.ts first. Continuing without locatability fields.");
+  }
+
   console.log("Fetching country data from REST Countries API...");
   const countries = await fetchCountries();
   console.log(`Fetched ${countries.length} countries`);
@@ -372,6 +388,7 @@ async function generateFlags(): Promise<void> {
 
       if (!code) return null;
 
+      const isoEntry = isoMap[code];
       return {
         code,
         name: country.name.common,
@@ -382,6 +399,9 @@ async function generateFlags(): Promise<void> {
         population: country.population,
         area: country.area,
         languages: country.languages ? Object.values(country.languages) : [],
+        isoNumeric: isoEntry?.isoNumeric,
+        locatable: Boolean(isoEntry),
+        repPoint: isoEntry?.repPoint,
       };
     })
     .filter((flag): flag is Flag => flag !== null)
@@ -410,6 +430,8 @@ async function generateFlags(): Promise<void> {
   console.log(`- Continents: ${continents.size} (${[...continents].join(", ")})`);
   console.log(`- Flags with color data: ${withColors}`);
   console.log(`- Average colors per flag: ${avgColors.toFixed(1)}`);
+  const locatable = flags.filter((f) => f.locatable).length;
+  console.log(`- Locatable (in 110m world-atlas): ${locatable}`);
 }
 
 // Run the script

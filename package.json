@@ -4,23 +4,31 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "tsx scripts/generate-flags.ts && next build",
+    "build": "tsx scripts/build-iso-map.ts && tsx scripts/generate-flags.ts && next build",
     "start": "next start",
     "lint": "next lint",
     "generate:flags": "tsx scripts/generate-flags.ts"
   },
   "dependencies": {
+    "d3-geo": "^3.1.1",
     "flag-icons": "^7.3.2",
     "framer-motion": "^11.18.2",
     "next": "^15.2.4",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "react-globe.gl": "^2.37.1",
+    "three": "^0.184.0",
+    "topojson-client": "^3.1.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.18",
+    "@types/d3-geo": "^3.1.0",
+    "@types/geojson": "^7946.0.16",
     "@types/node": "^22.10.5",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
+    "@types/three": "^0.184.0",
+    "@types/topojson-client": "^3.1.5",
     "eslint": "^9.18.0",
     "eslint-config-next": "^15.2.4",
     "postcss": "^8.5.1",

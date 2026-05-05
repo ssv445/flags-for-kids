@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Locate Game — Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons/css/flag-icons.min.css">
+<style>
+  :root {
+    --coral: #FF6B6B;
+    --sunny: #FFE66D;
+    --sky:   #4ECDC4;
+    --purple:#A78BFA;
+    --orange:#FF9F43;
+    --cream: #FFF5E6;
+    --dark:  #1A1A2E;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Nunito', system-ui, sans-serif;
+    background: #f0eee8;
+    color: var(--dark);
+    padding: 32px 16px 80px;
+  }
+  h1, h2 { font-family: 'Fredoka', sans-serif; margin: 0; }
+  .page-title { font-size: 22px; margin-bottom: 4px; }
+  .page-sub { color: #555; font-size: 14px; margin-bottom: 24px; }
+  .row {
+    display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start;
+  }
+  .frame-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .frame-label { font-family: 'Fredoka', sans-serif; font-weight: 600; color: #333; font-size: 14px; }
+  /* Phone frame */
+  .phone {
+    width: 375px; height: 720px;
+    background: var(--dark);
+    border-radius: 36px;
+    padding: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.18), 0 4px 12px rgba(0,0,0,0.08);
+    position: relative;
+  }
+  .phone::after {
+    content: '';
+    position: absolute; top: 18px; left: 50%; transform: translateX(-50%);
+    width: 110px; height: 24px; background: #000; border-radius: 16px;
+  }
+  .screen {
+    width: 100%; height: 100%;
+    border-radius: 26px;
+    background: #0b1024;
+    overflow: hidden;
+    position: relative;
+    color: #fff;
+  }
+
+  /* === Rules screen === */
+  .rules {
+    height: 100%;
+    background: linear-gradient(160deg, #1A1A2E 0%, #2a2660 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 32px 28px; text-align: center; gap: 20px;
+  }
+  .rules .badge { font-size: 64px; }
+  .rules h2 { font-size: 28px; color: #fff; }
+  .rules p { color: #cbd0e0; line-height: 1.5; font-size: 15px; max-width: 280px; }
+  .rules ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; text-align: left; max-width: 280px; }
+  .rules ul li { color: #d6dbeb; font-size: 14px; display: flex; gap: 10px; align-items: center; }
+  .rules ul li::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--sunny); flex: none; }
+  .btn-primary {
+    padding: 16px 32px; border: none; border-radius: 999px;
+    background: var(--coral); color: #fff; font-family: 'Fredoka', sans-serif; font-weight: 600;
+    font-size: 18px; cursor: pointer; box-shadow: 0 6px 0 #d04a4a;
+    min-width: 200px;
+  }
+
+  /* === Game screen === */
+  .game {
+    position: relative;
+    height: 100%;
+    background: radial-gradient(circle at 50% 40%, #1c2a55 0%, #0b1024 70%);
+    overflow: hidden;
+  }
+  /* HUD top */
+  .hud-top {
+    position: absolute; top: 0; left: 0; right: 0;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 14px 8px;
+    z-index: 5;
+    backdrop-filter: blur(6px);
+    background: linear-gradient(180deg, rgba(11,16,36,0.6) 0%, rgba(11,16,36,0) 100%);
+  }
+  .back-btn {
+    width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.12);
+    border: none; color: #fff; font-size: 18px; cursor: pointer; line-height: 1;
+  }
+  .flag-chip {
+    display: flex; align-items: center; gap: 8px;
+    background: #fff; padding: 6px 10px 6px 6px; border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  }
+  .flag-chip .flag {
+    width: 36px; height: 24px; border-radius: 4px; background-size: cover; background-position: center;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
+  }
+  .flag-chip .progress { color: #1A1A2E; font-weight: 800; font-size: 13px; padding-right: 4px; }
+
+  .timer {
+    background: var(--sunny); color: var(--dark);
+    font-family: 'Fredoka', sans-serif; font-weight: 700;
+    padding: 8px 14px; border-radius: 999px; font-size: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .timer.urgent { background: var(--coral); color: #fff; animation: pulse 0.8s infinite; }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+
+  /* Globe placeholder */
+  .globe-stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .globe {
+    width: 320px; height: 320px; border-radius: 50%;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(255,255,255,0.35), rgba(255,255,255,0) 50%),
+      radial-gradient(circle at 70% 70%, rgba(0,0,0,0.5), rgba(0,0,0,0) 60%),
+      conic-gradient(from 210deg, #2d6cb8, #4ECDC4, #6fbf73, #a4c869, #4ECDC4, #2d6cb8);
+    box-shadow:
+      inset -20px -20px 40px rgba(0,0,0,0.4),
+      inset 20px 20px 40px rgba(255,255,255,0.08),
+      0 30px 80px rgba(78,205,196,0.25);
+    position: relative;
+  }
+  /* Faux continents */
+  .globe::before {
+    content: '';
+    position: absolute; inset: 0; border-radius: 50%;
+    background:
+      radial-gradient(ellipse 14% 18% at 32% 35%, #6b8e3a 0%, transparent 70%),
+      radial-gradient(ellipse 22% 16% at 50% 28%, #6b8e3a 0%, transparent 70%),
+      radial-gradient(ellipse 18% 22% at 60% 60%, #b88f4b 0%, transparent 70%),
+      radial-gradient(ellipse 10% 14% at 78% 50%, #6b8e3a 0%, transparent 70%),
+      radial-gradient(ellipse 8% 10% at 25% 70%, #6b8e3a 0%, transparent 70%);
+    opacity: 0.85;
+  }
+
+  /* Crosshair */
+  .crosshair {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 56px; height: 56px;
+    z-index: 4; pointer-events: none;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,0.5));
+  }
+  .crosshair::before, .crosshair::after {
+    content: ''; position: absolute; left: 50%; top: 50%; background: #fff;
+  }
+  .crosshair::before { width: 2px; height: 56px; transform: translate(-50%, -50%); }
+  .crosshair::after  { width: 56px; height: 2px; transform: translate(-50%, -50%); }
+  .crosshair .ring {
+    position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid var(--coral);
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.7), inset 0 0 0 1px rgba(255,255,255,0.7);
+  }
+  .crosshair .dot {
+    position: absolute; left: 50%; top: 50%; width: 8px; height: 8px;
+    background: var(--coral); border: 2px solid #fff; border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Bottom buttons */
+  .hud-bottom {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 18px 16px calc(20px + env(safe-area-inset-bottom));
+    display: flex; gap: 10px; z-index: 5;
+    background: linear-gradient(0deg, rgba(11,16,36,0.65) 0%, rgba(11,16,36,0) 100%);
+  }
+  .btn-action {
+    flex: 1; height: 64px; border: none; border-radius: 18px;
+    font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 18px;
+    cursor: pointer; color: #fff;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.25);
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .btn-reveal { background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.3); box-shadow: none; }
+  .btn-locate { background: var(--coral); box-shadow: 0 6px 0 #d04a4a; }
+
+  .mute-btn {
+    position: absolute; top: 70px; right: 14px; z-index: 5;
+    width: 36px; height: 36px; border-radius: 50%;
+    border: none; background: rgba(255,255,255,0.12); color: #fff; font-size: 16px; cursor: pointer;
+  }
+
+  /* === Reveal state overlay === */
+  .reveal-banner {
+    position: absolute; top: 64px; left: 50%; transform: translateX(-50%);
+    background: var(--sunny); color: var(--dark);
+    padding: 10px 22px; border-radius: 999px;
+    font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    z-index: 6; white-space: nowrap;
+  }
+  .reveal-banner.correct { background: #6fbf73; color: #fff; }
+  .reveal-banner.wrong   { background: var(--coral); color: #fff; }
+  /* Highlighted country dot */
+  .country-pin {
+    position: absolute; left: 60%; top: 48%; transform: translate(-50%, -100%);
+    z-index: 4;
+    animation: bounce 1.2s infinite;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translate(-50%, -100%) translateY(0); }
+    50%      { transform: translate(-50%, -100%) translateY(-6px); }
+  }
+  .country-pin .head {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--orange); border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  }
+
+  /* === Score screen === */
+  .score {
+    height: 100%;
+    background: linear-gradient(160deg, #FF6B6B 0%, #FF9F43 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 40px 28px; text-align: center; gap: 16px;
+  }
+  .score .big { font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 96px; color: #fff; line-height: 1; }
+  .score .of { font-family: 'Fredoka', sans-serif; color: rgba(255,255,255,0.85); font-size: 28px; }
+  .score h2 { color: #fff; font-size: 26px; }
+  .score p { color: rgba(255,255,255,0.92); font-size: 15px; max-width: 280px; }
+  .score-actions { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 260px; margin-top: 8px; }
+  .btn-secondary {
+    padding: 14px 22px; border: 2px solid #fff; background: transparent;
+    border-radius: 999px; color: #fff; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 16px; cursor: pointer;
+  }
+  .btn-play-again {
+    padding: 16px 22px; border: none; background: #fff;
+    border-radius: 999px; color: var(--coral); font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 18px; cursor: pointer;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.15);
+  }
+
+  /* Notes block */
+  .notes {
+    max-width: 380px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    font-size: 14px; line-height: 1.5;
+  }
+  .notes h3 { font-family: 'Fredoka', sans-serif; margin: 0 0 10px; font-size: 16px; }
+  .notes ul { padding-left: 18px; margin: 0; }
+  .notes li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+
+<h1 class="page-title">Locate Game — UI Mockup</h1>
+<div class="page-sub">Three screens — Rules · Playing · Score · Reveal moment. Globe is a CSS placeholder; real version uses react-globe.gl.</div>
+
+<div class="row">
+
+  <!-- 1. Rules -->
+  <div class="frame-wrap">
+    <div class="frame-label">1. Rules</div>
+    <div class="phone"><div class="screen">
+      <div class="rules">
+        <div class="badge">🌍</div>
+        <h2>Find the Country!</h2>
+        <p>Spin the globe and put the country under the red pin.</p>
+        <ul>
+          <li>10 flags per round</li>
+          <li>60 seconds each</li>
+          <li>Tap <b>Reveal</b> to learn its location</li>
+        </ul>
+        <button class="btn-primary">Start ▶</button>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 2. Playing -->
+  <div class="frame-wrap">
+    <div class="frame-label">2. Playing</div>
+    <div class="phone"><div class="screen">
+      <div class="game">
+        <div class="hud-top">
+          <button class="back-btn" aria-label="Back">←</button>
+          <div class="flag-chip">
+            <div class="flag fi fi-br"></div>
+            <span class="progress">3 / 10</span>
+          </div>
+          <div class="timer">⏱ 47</div>
+        </div>
+        <button class="mute-btn" aria-label="Mute speech">🔊</button>
+
+        <div class="globe-stage">
+          <div class="globe"></div>
+        </div>
+
+        <div class="crosshair">
+          <div class="ring"></div>
+          <div class="dot"></div>
+        </div>
+
+        <div class="hud-bottom">
+          <button class="btn-action btn-reveal">👁 Reveal</button>
+          <button class="btn-action btn-locate">📍 Locate!</button>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 3. Reveal moment -->
+  <div class="frame-wrap">
+    <div class="frame-label">3. Reveal (Correct)</div>
+    <div class="phone"><div class="screen">
+      <div class="game">
+        <div class="hud-top">
+          <button class="back-btn" aria-label="Back">←</button>
+          <div class="flag-chip">
+            <div class="flag fi fi-br"></div>
+            <span class="progress">3 / 10</span>
+          </div>
+          <div class="timer">⏱ 31</div>
+        </div>
+        <div class="reveal-banner correct">✓ This is Brazil!</div>
+
+        <div class="globe-stage">
+          <div class="globe"></div>
+        </div>
+
+        <div class="country-pin"><div class="head"></div></div>
+
+        <div class="hud-bottom">
+          <button class="btn-action btn-locate" style="flex:1;">Next ▶</button>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 4. Score -->
+  <div class="frame-wrap">
+    <div class="frame-label">4. Score</div>
+    <div class="phone"><div class="screen">
+      <div class="score">
+        <div>
+          <span class="big">7</span><span class="of"> / 10</span>
+        </div>
+        <h2>Nice work!</h2>
+        <p>You found 7 countries. Tap Reveal next time to learn the ones you missed.</p>
+        <div class="score-actions">
+          <button class="btn-play-again">Play Again ▶</button>
+          <button class="btn-secondary">Back to Flags</button>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+</div>
+
+<div style="margin-top:32px;" class="notes">
+  <h3>Notes</h3>
+  <ul>
+    <li><b>Globe</b> is a CSS placeholder here. Real build uses react-globe.gl with world-atlas polygons.</li>
+    <li><b>Crosshair</b> is fixed at center of the globe canvas; you spin/zoom the globe under it.</li>
+    <li><b>Speech</b> on by default — speaks "Find Brazil!" at flag start, "This is Brazil" on reveal. 🔊 toggle in HUD persists.</li>
+    <li><b>Reveal</b> button or timer hitting 0 both fly the globe to the correct country and pulse a marker.</li>
+    <li><b>Score</b> = number correct out of 10. No stars, no time bonus — minimal.</li>
+    <li><b>Round mix:</b> 5 popular + 3 medium + 2 obscure, sorted most-familiar-first.</li>
+  </ul>
+</div>
+
+</body>
+</html>

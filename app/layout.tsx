@@ -65,6 +65,7 @@ export default function RootLayout({
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+        <link rel="prefetch" href="/data/countries-110m.json" as="fetch" crossOrigin="anonymous" />
       </head>
       <body className="antialiased dark-transition min-h-screen bg-cream dark:bg-dark">
         <ServiceWorkerRegistration />

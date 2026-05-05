@@ -54,6 +54,9 @@ export function Header() {
             <NavLink href="/slideshow" active={pathname === "/slideshow"}>
               🎬 Slideshow
             </NavLink>
+            <NavLink href="/locate" active={pathname === "/locate"}>
+              🌍 Locate
+            </NavLink>
             <NavLink href="/about" active={pathname === "/about"}>
               👋 About
             </NavLink>
@@ -112,6 +115,9 @@ export function Header() {
                 </MobileNavLink>
                 <MobileNavLink href="/slideshow" active={pathname === "/slideshow"}>
                   🎬 Slideshow
+                </MobileNavLink>
+                <MobileNavLink href="/locate" active={pathname === "/locate"}>
+                  🌍 Locate
                 </MobileNavLink>
                 <MobileNavLink href="/about" active={pathname === "/about"}>
                   👋 About

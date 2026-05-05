@@ -8,6 +8,10 @@ export interface Flag {
   population?: number;   // Population (optional)
   area?: number;         // Area in km² (optional)
   languages?: string[];  // Official languages (optional)
+  // Locate-game additions (build-time enriched):
+  isoNumeric?: string;       // ISO 3166-1 numeric, zero-padded (e.g., "356" for India)
+  locatable?: boolean;       // true if this country has a polygon in countries-110m.json
+  repPoint?: [number, number]; // [lng, lat] of largest-polygon centroid; for tiny-country tolerance
 }
 
 export interface FilterState {

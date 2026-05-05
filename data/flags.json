@@ -17,6 +17,12 @@
       "Dari",
       "Pashto",
       "Turkmen"
+    ],
+    "isoNumeric": "004",
+    "locatable": true,
+    "repPoint": [
+      66.00378286433505,
+      33.84034880613982
     ]
   },
   {
@@ -34,7 +40,8 @@
     "area": 1580,
     "languages": [
       "Swedish"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AL",
@@ -50,6 +57,12 @@
     "area": 28748,
     "languages": [
       "Albanian"
+    ],
+    "isoNumeric": "008",
+    "locatable": true,
+    "repPoint": [
+      20.033813412839294,
+      41.13444804196346
     ]
   },
   {
@@ -67,6 +80,12 @@
     "area": 2381741,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "012",
+    "locatable": true,
+    "repPoint": [
+      2.6119652341604183,
+      28.0854809639131
     ]
   },
   {
@@ -85,7 +104,8 @@
     "languages": [
       "English",
       "Samoan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AD",
@@ -102,7 +122,8 @@
     "area": 468,
     "languages": [
       "Catalan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AO",
@@ -119,6 +140,12 @@
     "area": 1246700,
     "languages": [
       "Portuguese"
+    ],
+    "isoNumeric": "024",
+    "locatable": true,
+    "repPoint": [
+      17.498718311939523,
+      -12.271856541510033
     ]
   },
   {
@@ -136,7 +163,8 @@
     "area": 91,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AQ",
@@ -147,7 +175,8 @@
     "colorCount": 0,
     "population": 1300,
     "area": 14000000,
-    "languages": []
+    "languages": [],
+    "locatable": false
   },
   {
     "code": "AG",
@@ -166,7 +195,8 @@
     "area": 442,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AR",
@@ -184,6 +214,12 @@
     "languages": [
       "Guaraní",
       "Spanish"
+    ],
+    "isoNumeric": "032",
+    "locatable": true,
+    "repPoint": [
+      -64.73839186901893,
+      -34.56956898073477
     ]
   },
   {
@@ -201,6 +237,12 @@
     "area": 29743,
     "languages": [
       "Armenian"
+    ],
+    "isoNumeric": "051",
+    "locatable": true,
+    "repPoint": [
+      45.00957332920173,
+      40.21443732361939
     ]
   },
   {
@@ -220,7 +262,8 @@
     "languages": [
       "Dutch",
       "Papiamento"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "AU",
@@ -237,6 +280,12 @@
     "area": 7692024,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "036",
+    "locatable": true,
+    "repPoint": [
+      134.22542096291437,
+      -25.618341510478736
     ]
   },
   {
@@ -253,6 +302,12 @@
     "area": 83871,
     "languages": [
       "German"
+    ],
+    "isoNumeric": "040",
+    "locatable": true,
+    "repPoint": [
+      14.060187611717481,
+      47.62095064753284
     ]
   },
   {
@@ -271,6 +326,12 @@
     "area": 86600,
     "languages": [
       "Azerbaijani"
+    ],
+    "isoNumeric": "031",
+    "locatable": true,
+    "repPoint": [
+      47.68577119165926,
+      40.279019460990206
     ]
   },
   {
@@ -288,6 +349,12 @@
     "area": 13943,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "044",
+    "locatable": true,
+    "repPoint": [
+      -77.91441403302684,
+      24.506073572847388
     ]
   },
   {
@@ -304,7 +371,8 @@
     "area": 765,
     "languages": [
       "Arabic"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BD",
@@ -320,6 +388,12 @@
     "area": 147570,
     "languages": [
       "Bengali"
+    ],
+    "isoNumeric": "050",
+    "locatable": true,
+    "repPoint": [
+      90.27633888995999,
+      23.83388512678864
     ]
   },
   {
@@ -337,7 +411,8 @@
     "area": 430,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BY",
@@ -355,6 +430,12 @@
     "languages": [
       "Belarusian",
       "Russian"
+    ],
+    "isoNumeric": "112",
+    "locatable": true,
+    "repPoint": [
+      27.96493659159701,
+      53.4952448607845
     ]
   },
   {
@@ -374,6 +455,12 @@
       "German",
       "French",
       "Dutch"
+    ],
+    "isoNumeric": "056",
+    "locatable": true,
+    "repPoint": [
+      4.587689788220876,
+      50.652595886622976
     ]
   },
   {
@@ -393,6 +480,12 @@
       "Belizean Creole",
       "English",
       "Spanish"
+    ],
+    "isoNumeric": "084",
+    "locatable": true,
+    "repPoint": [
+      -88.70377666806235,
+      17.1947108110114
     ]
   },
   {
@@ -410,6 +503,12 @@
     "area": 112622,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "204",
+    "locatable": true,
+    "repPoint": [
+      2.3364334648703755,
+      9.642306963005444
     ]
   },
   {
@@ -427,7 +526,8 @@
     "area": 54,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BT",
@@ -444,6 +544,12 @@
     "area": 38394,
     "languages": [
       "Dzongkha"
+    ],
+    "isoNumeric": "064",
+    "locatable": true,
+    "repPoint": [
+      90.47333990862937,
+      27.42955969804518
     ]
   },
   {
@@ -464,6 +570,12 @@
       "Guaraní",
       "Quechua",
       "Spanish"
+    ],
+    "isoNumeric": "068",
+    "locatable": true,
+    "repPoint": [
+      -64.6546868524375,
+      -16.703909810404923
     ]
   },
   {
@@ -483,6 +595,12 @@
       "Bosnian",
       "Croatian",
       "Serbian"
+    ],
+    "isoNumeric": "070",
+    "locatable": true,
+    "repPoint": [
+      17.822903050130382,
+      44.17881096605558
     ]
   },
   {
@@ -501,6 +619,12 @@
     "languages": [
       "English",
       "Tswana"
+    ],
+    "isoNumeric": "072",
+    "locatable": true,
+    "repPoint": [
+      23.78302662156597,
+      -22.082329750830223
     ]
   },
   {
@@ -514,7 +638,8 @@
     "area": 49,
     "languages": [
       "Norwegian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BR",
@@ -532,6 +657,12 @@
     "area": 8515767,
     "languages": [
       "Portuguese"
+    ],
+    "isoNumeric": "076",
+    "locatable": true,
+    "repPoint": [
+      -53.172527779720134,
+      -10.655474918772184
     ]
   },
   {
@@ -548,7 +679,8 @@
     "area": 60,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "VG",
@@ -564,7 +696,8 @@
     "area": 151,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BN",
@@ -582,6 +715,12 @@
     "area": 5765,
     "languages": [
       "Malay"
+    ],
+    "isoNumeric": "096",
+    "locatable": true,
+    "repPoint": [
+      114.915104486191,
+      4.690141346078837
     ]
   },
   {
@@ -599,6 +738,12 @@
     "area": 110879,
     "languages": [
       "Bulgarian"
+    ],
+    "isoNumeric": "100",
+    "locatable": true,
+    "repPoint": [
+      25.187509595656323,
+      42.7559432839268
     ]
   },
   {
@@ -616,6 +761,12 @@
     "area": 272967,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "854",
+    "locatable": true,
+    "repPoint": [
+      -1.7827610045784543,
+      12.31295007840512
     ]
   },
   {
@@ -634,6 +785,12 @@
     "languages": [
       "French",
       "Kirundi"
+    ],
+    "isoNumeric": "108",
+    "locatable": true,
+    "repPoint": [
+      29.91403682471914,
+      -3.3776956312361057
     ]
   },
   {
@@ -651,6 +808,12 @@
     "area": 181035,
     "languages": [
       "Khmer"
+    ],
+    "isoNumeric": "116",
+    "locatable": true,
+    "repPoint": [
+      104.87409804573856,
+      12.684927562145091
     ]
   },
   {
@@ -669,6 +832,12 @@
     "languages": [
       "English",
       "French"
+    ],
+    "isoNumeric": "120",
+    "locatable": true,
+    "repPoint": [
+      12.605967962806472,
+      5.654325259855498
     ]
   },
   {
@@ -686,6 +855,12 @@
     "languages": [
       "English",
       "French"
+    ],
+    "isoNumeric": "124",
+    "locatable": true,
+    "repPoint": [
+      -97.85926317450877,
+      58.449990269172936
     ]
   },
   {
@@ -704,7 +879,8 @@
     "area": 4033,
     "languages": [
       "Portuguese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "BQ",
@@ -719,7 +895,8 @@
       "English",
       "Dutch",
       "Papiamento"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "KY",
@@ -736,7 +913,8 @@
     "area": 264,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CF",
@@ -756,6 +934,12 @@
     "languages": [
       "French",
       "Sango"
+    ],
+    "isoNumeric": "140",
+    "locatable": true,
+    "repPoint": [
+      20.367667865493242,
+      6.546760195132757
     ]
   },
   {
@@ -774,6 +958,12 @@
     "languages": [
       "Arabic",
       "French"
+    ],
+    "isoNumeric": "148",
+    "locatable": true,
+    "repPoint": [
+      18.57378521873008,
+      15.276051828357305
     ]
   },
   {
@@ -791,6 +981,12 @@
     "area": 756102,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "152",
+    "locatable": true,
+    "repPoint": [
+      -71.2381860666697,
+      -35.88212923423053
     ]
   },
   {
@@ -807,6 +1003,12 @@
     "area": 9706961,
     "languages": [
       "Chinese"
+    ],
+    "isoNumeric": "156",
+    "locatable": true,
+    "repPoint": [
+      103.42449405526926,
+      36.74830094439989
     ]
   },
   {
@@ -825,7 +1027,8 @@
     "area": 135,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CC",
@@ -842,7 +1045,8 @@
     "area": 14,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CO",
@@ -859,6 +1063,12 @@
     "area": 1141748,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "170",
+    "locatable": true,
+    "repPoint": [
+      -73.07345714315181,
+      3.9163468591418087
     ]
   },
   {
@@ -880,7 +1090,8 @@
       "Arabic",
       "French",
       "Comorian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CK",
@@ -898,7 +1109,8 @@
     "languages": [
       "English",
       "Cook Islands Māori"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CR",
@@ -915,6 +1127,12 @@
     "area": 51100,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "188",
+    "locatable": true,
+    "repPoint": [
+      -84.17346390091669,
+      9.965837710986868
     ]
   },
   {
@@ -932,6 +1150,12 @@
     "area": 56594,
     "languages": [
       "Croatian"
+    ],
+    "isoNumeric": "191",
+    "locatable": true,
+    "repPoint": [
+      16.567328503658622,
+      45.0098474173622
     ]
   },
   {
@@ -949,6 +1173,12 @@
     "area": 109884,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "192",
+    "locatable": true,
+    "repPoint": [
+      -78.93178529323538,
+      21.647273803320633
     ]
   },
   {
@@ -968,7 +1198,8 @@
       "English",
       "Dutch",
       "Papiamento"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "CY",
@@ -986,6 +1217,12 @@
     "languages": [
       "Greek",
       "Turkish"
+    ],
+    "isoNumeric": "196",
+    "locatable": true,
+    "repPoint": [
+      33.039135506274135,
+      34.90749088955728
     ]
   },
   {
@@ -1004,6 +1241,12 @@
     "languages": [
       "Czech",
       "Slovak"
+    ],
+    "isoNumeric": "203",
+    "locatable": true,
+    "repPoint": [
+      15.342931449194108,
+      49.77975008637941
     ]
   },
   {
@@ -1020,6 +1263,12 @@
     "area": 43094,
     "languages": [
       "Danish"
+    ],
+    "isoNumeric": "208",
+    "locatable": true,
+    "repPoint": [
+      9.302889607554249,
+      56.20999615376141
     ]
   },
   {
@@ -1039,6 +1288,12 @@
     "languages": [
       "Arabic",
       "French"
+    ],
+    "isoNumeric": "262",
+    "locatable": true,
+    "repPoint": [
+      42.49723339364747,
+      11.772803533017383
     ]
   },
   {
@@ -1059,7 +1314,8 @@
     "area": 751,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "DO",
@@ -1076,6 +1332,12 @@
     "area": 48671,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "214",
+    "locatable": true,
+    "repPoint": [
+      -70.46185863870569,
+      18.885420716111305
     ]
   },
   {
@@ -1097,6 +1359,12 @@
       "Lingala",
       "Tshiluba",
       "Swahili"
+    ],
+    "isoNumeric": "180",
+    "locatable": true,
+    "repPoint": [
+      23.576774876441075,
+      -2.8386572891057495
     ]
   },
   {
@@ -1114,6 +1382,12 @@
     "area": 276841,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "218",
+    "locatable": true,
+    "repPoint": [
+      -78.38369518037301,
+      -1.4544335502342323
     ]
   },
   {
@@ -1132,6 +1406,12 @@
     "area": 1002450,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "818",
+    "locatable": true,
+    "repPoint": [
+      29.860980187510144,
+      26.47492982089098
     ]
   },
   {
@@ -1148,13 +1428,19 @@
     "area": 21041,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "222",
+    "locatable": true,
+    "repPoint": [
+      -88.87191160917233,
+      13.726209872261462
     ]
   },
   {
     "code": "GQ",
     "name": "Equatorial Guinea",
     "continent": "Africa",
-    "capital": "Malabo",
+    "capital": "Ciudad de la Paz",
     "colors": [
       "#3E9A00",
       "#FFFFFF",
@@ -1168,6 +1454,12 @@
       "French",
       "Portuguese",
       "Spanish"
+    ],
+    "isoNumeric": "226",
+    "locatable": true,
+    "repPoint": [
+      10.365692891756174,
+      1.6463619203400401
     ]
   },
   {
@@ -1188,6 +1480,12 @@
       "Arabic",
       "English",
       "Tigrinya"
+    ],
+    "isoNumeric": "232",
+    "locatable": true,
+    "repPoint": [
+      38.68853071393093,
+      15.42725729052111
     ]
   },
   {
@@ -1205,6 +1503,12 @@
     "area": 45227,
     "languages": [
       "Estonian"
+    ],
+    "isoNumeric": "233",
+    "locatable": true,
+    "repPoint": [
+      25.830578101202892,
+      58.64139230592771
     ]
   },
   {
@@ -1225,6 +1529,12 @@
     "languages": [
       "English",
       "Swazi"
+    ],
+    "isoNumeric": "748",
+    "locatable": true,
+    "repPoint": [
+      31.395057294837454,
+      -26.48961036713719
     ]
   },
   {
@@ -1243,6 +1553,12 @@
     "area": 1104300,
     "languages": [
       "Amharic"
+    ],
+    "isoNumeric": "231",
+    "locatable": true,
+    "repPoint": [
+      39.559805226311504,
+      8.645911998905826
     ]
   },
   {
@@ -1259,7 +1575,8 @@
     "area": 12173,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "FO",
@@ -1277,7 +1594,8 @@
     "languages": [
       "Danish",
       "Faroese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "FJ",
@@ -1297,6 +1615,12 @@
       "English",
       "Fijian",
       "Fiji Hindi"
+    ],
+    "isoNumeric": "242",
+    "locatable": true,
+    "repPoint": [
+      177.9975036778496,
+      -17.830808352302878
     ]
   },
   {
@@ -1314,6 +1638,12 @@
     "languages": [
       "Finnish",
       "Swedish"
+    ],
+    "isoNumeric": "246",
+    "locatable": true,
+    "repPoint": [
+      26.141602718872342,
+      64.26099646498538
     ]
   },
   {
@@ -1331,6 +1661,12 @@
     "area": 543908,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "250",
+    "locatable": true,
+    "repPoint": [
+      2.349132867711195,
+      46.55893175695018
     ]
   },
   {
@@ -1348,7 +1684,8 @@
     "area": 83534,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "PF",
@@ -1365,7 +1702,8 @@
     "area": 4167,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "TF",
@@ -1382,7 +1720,8 @@
     "area": 7747,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GA",
@@ -1399,6 +1738,12 @@
     "area": 267668,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "266",
+    "locatable": true,
+    "repPoint": [
+      11.687429649125715,
+      -0.6468832071208367
     ]
   },
   {
@@ -1417,6 +1762,12 @@
     "area": 10689,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "270",
+    "locatable": true,
+    "repPoint": [
+      -15.432659224733518,
+      13.476739304475803
     ]
   },
   {
@@ -1433,6 +1784,12 @@
     "area": 69700,
     "languages": [
       "Georgian"
+    ],
+    "isoNumeric": "268",
+    "locatable": true,
+    "repPoint": [
+      43.49912972638795,
+      42.167901160020655
     ]
   },
   {
@@ -1450,6 +1807,12 @@
     "area": 357114,
     "languages": [
       "German"
+    ],
+    "isoNumeric": "276",
+    "locatable": true,
+    "repPoint": [
+      10.270397238175605,
+      51.077444092791865
     ]
   },
   {
@@ -1468,6 +1831,12 @@
     "area": 238533,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "288",
+    "locatable": true,
+    "repPoint": [
+      -1.2370763863815333,
+      7.923471570231706
     ]
   },
   {
@@ -1484,7 +1853,8 @@
     "area": 6,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GR",
@@ -1500,6 +1870,12 @@
     "area": 131990,
     "languages": [
       "Greek"
+    ],
+    "isoNumeric": "300",
+    "locatable": true,
+    "repPoint": [
+      22.54607404925731,
+      39.32277306371378
     ]
   },
   {
@@ -1516,6 +1892,12 @@
     "area": 2166086,
     "languages": [
       "Greenlandic"
+    ],
+    "isoNumeric": "304",
+    "locatable": true,
+    "repPoint": [
+      -41.96489665506513,
+      73.15074181673786
     ]
   },
   {
@@ -1533,7 +1915,8 @@
     "area": 344,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GP",
@@ -1550,7 +1933,8 @@
     "area": 1628,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GU",
@@ -1569,7 +1953,8 @@
       "Chamorro",
       "English",
       "Spanish"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GT",
@@ -1585,6 +1970,12 @@
     "area": 108889,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "320",
+    "locatable": true,
+    "repPoint": [
+      -90.37169443008953,
+      15.696073861022391
     ]
   },
   {
@@ -1604,7 +1995,8 @@
       "English",
       "French",
       "Guernésiais"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "GN",
@@ -1621,6 +2013,12 @@
     "area": 245857,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "324",
+    "locatable": true,
+    "repPoint": [
+      -11.055196197027318,
+      10.450014036050117
     ]
   },
   {
@@ -1640,6 +2038,12 @@
     "languages": [
       "Portuguese",
       "Upper Guinea Creole"
+    ],
+    "isoNumeric": "624",
+    "locatable": true,
+    "repPoint": [
+      -15.110392864548576,
+      12.024038012408404
     ]
   },
   {
@@ -1659,6 +2063,12 @@
     "area": 214969,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "328",
+    "locatable": true,
+    "repPoint": [
+      -58.96940684277811,
+      4.7860844635240625
     ]
   },
   {
@@ -1677,6 +2087,12 @@
     "languages": [
       "French",
       "Haitian Creole"
+    ],
+    "isoNumeric": "332",
+    "locatable": true,
+    "repPoint": [
+      -72.65906040585877,
+      18.900261803200927
     ]
   },
   {
@@ -1690,7 +2106,8 @@
     "area": 412,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "HN",
@@ -1706,6 +2123,12 @@
     "area": 112492,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "340",
+    "locatable": true,
+    "repPoint": [
+      -86.5928338545046,
+      14.825126033905285
     ]
   },
   {
@@ -1723,7 +2146,8 @@
     "languages": [
       "English",
       "Chinese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "HU",
@@ -1740,6 +2164,12 @@
     "area": 93028,
     "languages": [
       "Hungarian"
+    ],
+    "isoNumeric": "348",
+    "locatable": true,
+    "repPoint": [
+      19.34303887071611,
+      47.203540347386706
     ]
   },
   {
@@ -1757,6 +2187,12 @@
     "area": 103000,
     "languages": [
       "Icelandic"
+    ],
+    "isoNumeric": "352",
+    "locatable": true,
+    "repPoint": [
+      -18.765099306660964,
+      65.07979964149162
     ]
   },
   {
@@ -1777,6 +2213,12 @@
       "English",
       "Hindi",
       "Tamil"
+    ],
+    "isoNumeric": "356",
+    "locatable": true,
+    "repPoint": [
+      79.5399171238518,
+      22.819169766905116
     ]
   },
   {
@@ -1793,6 +2235,12 @@
     "area": 1904569,
     "languages": [
       "Indonesian"
+    ],
+    "isoNumeric": "360",
+    "locatable": true,
+    "repPoint": [
+      114.02162901017277,
+      -0.2549047754597912
     ]
   },
   {
@@ -1810,6 +2258,12 @@
     "area": 1648195,
     "languages": [
       "Persian (Farsi)"
+    ],
+    "isoNumeric": "364",
+    "locatable": true,
+    "repPoint": [
+      54.45297488708861,
+      32.47413591485104
     ]
   },
   {
@@ -1830,6 +2284,12 @@
       "Arabic",
       "Aramaic",
       "Sorani"
+    ],
+    "isoNumeric": "368",
+    "locatable": true,
+    "repPoint": [
+      43.78694947477871,
+      33.009692831957
     ]
   },
   {
@@ -1848,6 +2308,12 @@
     "languages": [
       "English",
       "Irish"
+    ],
+    "isoNumeric": "372",
+    "locatable": true,
+    "repPoint": [
+      -8.017007679860992,
+      53.17177955737033
     ]
   },
   {
@@ -1865,7 +2331,8 @@
     "languages": [
       "English",
       "Manx"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "IL",
@@ -1882,6 +2349,12 @@
     "languages": [
       "Arabic",
       "Hebrew"
+    ],
+    "isoNumeric": "376",
+    "locatable": true,
+    "repPoint": [
+      35.00098872102661,
+      31.479074944386973
     ]
   },
   {
@@ -1900,6 +2373,12 @@
     "languages": [
       "Italian",
       "Catalan"
+    ],
+    "isoNumeric": "380",
+    "locatable": true,
+    "repPoint": [
+      12.367042766021983,
+      43.428349900161564
     ]
   },
   {
@@ -1917,6 +2396,12 @@
     "area": 322463,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "384",
+    "locatable": true,
+    "repPoint": [
+      -5.6118596115146016,
+      7.551542611587612
     ]
   },
   {
@@ -1935,6 +2420,12 @@
     "languages": [
       "English",
       "Jamaican Patois"
+    ],
+    "isoNumeric": "388",
+    "locatable": true,
+    "repPoint": [
+      -77.3242833360015,
+      18.138349933393062
     ]
   },
   {
@@ -1951,6 +2442,12 @@
     "area": 377930,
     "languages": [
       "Japanese"
+    ],
+    "isoNumeric": "392",
+    "locatable": true,
+    "repPoint": [
+      136.71316158714404,
+      36.008249696325294
     ]
   },
   {
@@ -1970,7 +2467,8 @@
       "English",
       "French",
       "Jèrriais"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "JO",
@@ -1988,6 +2486,12 @@
     "area": 89342,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "400",
+    "locatable": true,
+    "repPoint": [
+      36.76633279685366,
+      31.24021662821788
     ]
   },
   {
@@ -2005,6 +2509,12 @@
     "languages": [
       "Kazakh",
       "Russian"
+    ],
+    "isoNumeric": "398",
+    "locatable": true,
+    "repPoint": [
+      67.23568238185364,
+      48.40585039153327
     ]
   },
   {
@@ -2024,6 +2534,12 @@
     "languages": [
       "English",
       "Swahili"
+    ],
+    "isoNumeric": "404",
+    "locatable": true,
+    "repPoint": [
+      37.79137160957356,
+      0.5955045214626363
     ]
   },
   {
@@ -2043,7 +2559,8 @@
     "languages": [
       "English",
       "Gilbertese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "XK",
@@ -2061,7 +2578,8 @@
     "languages": [
       "Albanian",
       "Serbian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "KW",
@@ -2079,6 +2597,12 @@
     "area": 17818,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "414",
+    "locatable": true,
+    "repPoint": [
+      47.600841125608405,
+      29.30717382955798
     ]
   },
   {
@@ -2096,6 +2620,12 @@
     "languages": [
       "Kyrgyz",
       "Russian"
+    ],
+    "isoNumeric": "417",
+    "locatable": true,
+    "repPoint": [
+      74.58707165651145,
+      41.51871044617252
     ]
   },
   {
@@ -2113,6 +2643,12 @@
     "area": 236800,
     "languages": [
       "Lao"
+    ],
+    "isoNumeric": "418",
+    "locatable": true,
+    "repPoint": [
+      103.78720209034533,
+      18.430864535001444
     ]
   },
   {
@@ -2129,6 +2665,12 @@
     "area": 64559,
     "languages": [
       "Latvian"
+    ],
+    "isoNumeric": "428",
+    "locatable": true,
+    "repPoint": [
+      24.839360592335915,
+      56.817275563585156
     ]
   },
   {
@@ -2147,6 +2689,12 @@
     "languages": [
       "Arabic",
       "French"
+    ],
+    "isoNumeric": "422",
+    "locatable": true,
+    "repPoint": [
+      35.86843689863866,
+      33.91020649639143
     ]
   },
   {
@@ -2166,6 +2714,12 @@
     "languages": [
       "English",
       "Sotho"
+    ],
+    "isoNumeric": "426",
+    "locatable": true,
+    "repPoint": [
+      28.171555522078112,
+      -29.624638503533284
     ]
   },
   {
@@ -2183,6 +2737,12 @@
     "area": 111369,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "430",
+    "locatable": true,
+    "repPoint": [
+      -9.408620608546414,
+      6.43027308451388
     ]
   },
   {
@@ -2200,6 +2760,12 @@
     "area": 1759540,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "434",
+    "locatable": true,
+    "repPoint": [
+      18.030449428057654,
+      26.988217377314836
     ]
   },
   {
@@ -2217,7 +2783,8 @@
     "area": 160,
     "languages": [
       "German"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "LT",
@@ -2234,6 +2801,12 @@
     "area": 65300,
     "languages": [
       "Lithuanian"
+    ],
+    "isoNumeric": "440",
+    "locatable": true,
+    "repPoint": [
+      23.888139070035304,
+      55.28275891978343
     ]
   },
   {
@@ -2253,6 +2826,12 @@
       "German",
       "French",
       "Luxembourgish"
+    ],
+    "isoNumeric": "442",
+    "locatable": true,
+    "repPoint": [
+      5.966117052708055,
+      49.76493278103263
     ]
   },
   {
@@ -2270,7 +2849,8 @@
     "languages": [
       "Portuguese",
       "Chinese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MG",
@@ -2288,6 +2868,12 @@
     "languages": [
       "French",
       "Malagasy"
+    ],
+    "isoNumeric": "450",
+    "locatable": true,
+    "repPoint": [
+      46.72937369519617,
+      -19.301226774718454
     ]
   },
   {
@@ -2306,6 +2892,12 @@
     "languages": [
       "English",
       "Chewa"
+    ],
+    "isoNumeric": "454",
+    "locatable": true,
+    "repPoint": [
+      34.186025820422806,
+      -13.159247983782143
     ]
   },
   {
@@ -2325,6 +2917,12 @@
     "languages": [
       "English",
       "Malay"
+    ],
+    "isoNumeric": "458",
+    "locatable": true,
+    "repPoint": [
+      114.66844310609605,
+      3.548121763854516
     ]
   },
   {
@@ -2342,7 +2940,8 @@
     "area": 300,
     "languages": [
       "Maldivian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "ML",
@@ -2359,6 +2958,12 @@
     "area": 1240192,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "466",
+    "locatable": true,
+    "repPoint": [
+      -3.5929264607867344,
+      17.240422151001493
     ]
   },
   {
@@ -2376,7 +2981,8 @@
     "languages": [
       "English",
       "Maltese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MH",
@@ -2394,7 +3000,8 @@
     "languages": [
       "English",
       "Marshallese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MQ",
@@ -2411,7 +3018,8 @@
     "area": 1128,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MR",
@@ -2428,6 +3036,12 @@
     "area": 1030700,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "478",
+    "locatable": true,
+    "repPoint": [
+      -10.348677416082428,
+      20.180316183391973
     ]
   },
   {
@@ -2448,7 +3062,8 @@
       "English",
       "French",
       "Mauritian Creole"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "YT",
@@ -2465,7 +3080,8 @@
     "area": 374,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MX",
@@ -2482,6 +3098,12 @@
     "area": 1964375,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "484",
+    "locatable": true,
+    "repPoint": [
+      -102.22312784904648,
+      23.91341645154164
     ]
   },
   {
@@ -2498,7 +3120,8 @@
     "area": 702,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MD",
@@ -2515,6 +3138,12 @@
     "area": 33847,
     "languages": [
       "Romanian"
+    ],
+    "isoNumeric": "498",
+    "locatable": true,
+    "repPoint": [
+      28.4197316411912,
+      47.19636858392226
     ]
   },
   {
@@ -2531,7 +3160,8 @@
     "area": 2.02,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MN",
@@ -2548,6 +3178,12 @@
     "area": 1564110,
     "languages": [
       "Mongolian"
+    ],
+    "isoNumeric": "496",
+    "locatable": true,
+    "repPoint": [
+      103.01565952926072,
+      46.95419911477368
     ]
   },
   {
@@ -2564,6 +3200,12 @@
     "area": 13812,
     "languages": [
       "Montenegrin"
+    ],
+    "isoNumeric": "499",
+    "locatable": true,
+    "repPoint": [
+      19.285440256721888,
+      42.78780405491092
     ]
   },
   {
@@ -2581,7 +3223,8 @@
     "area": 102,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MA",
@@ -2598,6 +3241,12 @@
     "languages": [
       "Arabic",
       "Berber"
+    ],
+    "isoNumeric": "504",
+    "locatable": true,
+    "repPoint": [
+      -8.693667945346007,
+      29.815372044664567
     ]
   },
   {
@@ -2617,6 +3266,12 @@
     "area": 801590,
     "languages": [
       "Portuguese"
+    ],
+    "isoNumeric": "508",
+    "locatable": true,
+    "repPoint": [
+      35.54224341292384,
+      -17.15408177172934
     ]
   },
   {
@@ -2635,6 +3290,12 @@
     "area": 676578,
     "languages": [
       "Burmese"
+    ],
+    "isoNumeric": "104",
+    "locatable": true,
+    "repPoint": [
+      96.51319759040689,
+      20.944799841822928
     ]
   },
   {
@@ -2662,6 +3323,12 @@
       "Lozi",
       "Ndonga",
       "Tswana"
+    ],
+    "isoNumeric": "516",
+    "locatable": true,
+    "repPoint": [
+      17.142187820423356,
+      -22.040120721139512
     ]
   },
   {
@@ -2680,7 +3347,8 @@
     "languages": [
       "English",
       "Nauru"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "NP",
@@ -2697,6 +3365,12 @@
     "area": 147181,
     "languages": [
       "Nepali"
+    ],
+    "isoNumeric": "524",
+    "locatable": true,
+    "repPoint": [
+      84.04345054999912,
+      28.248958231527833
     ]
   },
   {
@@ -2714,6 +3388,12 @@
     "area": 41865,
     "languages": [
       "Dutch"
+    ],
+    "isoNumeric": "528",
+    "locatable": true,
+    "repPoint": [
+      5.4998938360794805,
+      52.29287475775403
     ]
   },
   {
@@ -2731,6 +3411,12 @@
     "area": 18575,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "540",
+    "locatable": true,
+    "repPoint": [
+      165.52837696708968,
+      -21.26095047398029
     ]
   },
   {
@@ -2750,6 +3436,12 @@
       "English",
       "Māori",
       "New Zealand Sign Language"
+    ],
+    "isoNumeric": "554",
+    "locatable": true,
+    "repPoint": [
+      170.59745311971153,
+      -43.96199923972681
     ]
   },
   {
@@ -2766,6 +3458,12 @@
     "area": 130373,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "558",
+    "locatable": true,
+    "repPoint": [
+      -85.02148399862018,
+      12.846636906615657
     ]
   },
   {
@@ -2783,6 +3481,12 @@
     "area": 1267000,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "562",
+    "locatable": true,
+    "repPoint": [
+      9.274701830040073,
+      17.340374170519883
     ]
   },
   {
@@ -2799,6 +3503,12 @@
     "area": 923768,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "566",
+    "locatable": true,
+    "repPoint": [
+      7.985765714993629,
+      9.544611591809016
     ]
   },
   {
@@ -2817,7 +3527,8 @@
     "languages": [
       "English",
       "Niuean"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "NF",
@@ -2834,7 +3545,8 @@
     "languages": [
       "English",
       "Norfuk"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "KP",
@@ -2851,6 +3563,12 @@
     "area": 120538,
     "languages": [
       "Korean"
+    ],
+    "isoNumeric": "408",
+    "locatable": true,
+    "repPoint": [
+      127.13083425052821,
+      40.12972430624999
     ]
   },
   {
@@ -2867,6 +3585,12 @@
     "area": 25713,
     "languages": [
       "Macedonian"
+    ],
+    "isoNumeric": "807",
+    "locatable": true,
+    "repPoint": [
+      21.696134119117193,
+      41.60575552260215
     ]
   },
   {
@@ -2885,7 +3609,8 @@
       "Carolinian",
       "Chamorro",
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "NO",
@@ -2904,6 +3629,12 @@
       "Norwegian Nynorsk",
       "Norwegian Bokmål",
       "Sami"
+    ],
+    "isoNumeric": "578",
+    "locatable": true,
+    "repPoint": [
+      12.368022653390383,
+      64.0861046097239
     ]
   },
   {
@@ -2921,6 +3652,12 @@
     "area": 309500,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "512",
+    "locatable": true,
+    "repPoint": [
+      56.06658637939546,
+      20.562492124080563
     ]
   },
   {
@@ -2938,6 +3675,12 @@
     "languages": [
       "English",
       "Urdu"
+    ],
+    "isoNumeric": "586",
+    "locatable": true,
+    "repPoint": [
+      69.23497895799804,
+      29.90821391826716
     ]
   },
   {
@@ -2955,7 +3698,8 @@
     "languages": [
       "English",
       "Palauan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "PS",
@@ -2973,6 +3717,12 @@
     "area": 6220,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "275",
+    "locatable": true,
+    "repPoint": [
+      35.272787311818156,
+      31.9398243596657
     ]
   },
   {
@@ -2990,6 +3740,12 @@
     "area": 75417,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "591",
+    "locatable": true,
+    "repPoint": [
+      -80.10925094669992,
+      8.532626555780435
     ]
   },
   {
@@ -3010,6 +3766,12 @@
       "English",
       "Hiri Motu",
       "Tok Pisin"
+    ],
+    "isoNumeric": "598",
+    "locatable": true,
+    "repPoint": [
+      144.32164347566285,
+      -6.644858682322825
     ]
   },
   {
@@ -3028,6 +3790,12 @@
     "languages": [
       "Guaraní",
       "Spanish"
+    ],
+    "isoNumeric": "600",
+    "locatable": true,
+    "repPoint": [
+      -58.43176848852881,
+      -23.2296961601115
     ]
   },
   {
@@ -3046,6 +3814,12 @@
       "Aymara",
       "Quechua",
       "Spanish"
+    ],
+    "isoNumeric": "604",
+    "locatable": true,
+    "repPoint": [
+      -74.43056901477348,
+      -9.147133411380073
     ]
   },
   {
@@ -3065,6 +3839,12 @@
     "languages": [
       "English",
       "Filipino"
+    ],
+    "isoNumeric": "608",
+    "locatable": true,
+    "repPoint": [
+      121.55047982891469,
+      15.741662466474505
     ]
   },
   {
@@ -3081,7 +3861,8 @@
     "area": 47,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "PL",
@@ -3097,6 +3878,12 @@
     "area": 312679,
     "languages": [
       "Polish"
+    ],
+    "isoNumeric": "616",
+    "locatable": true,
+    "repPoint": [
+      19.343765521406297,
+      52.13407363786625
     ]
   },
   {
@@ -3115,6 +3902,12 @@
     "area": 92090,
     "languages": [
       "Portuguese"
+    ],
+    "isoNumeric": "620",
+    "locatable": true,
+    "repPoint": [
+      -8.061099069677793,
+      39.60724729769296
     ]
   },
   {
@@ -3133,6 +3926,12 @@
     "languages": [
       "English",
       "Spanish"
+    ],
+    "isoNumeric": "630",
+    "locatable": true,
+    "repPoint": [
+      -66.47905702647654,
+      18.238007898653617
     ]
   },
   {
@@ -3149,6 +3948,12 @@
     "area": 11586,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "634",
+    "locatable": true,
+    "repPoint": [
+      51.18384466969244,
+      25.32098322904745
     ]
   },
   {
@@ -3168,6 +3973,12 @@
       "French",
       "Kikongo",
       "Lingala"
+    ],
+    "isoNumeric": "178",
+    "locatable": true,
+    "repPoint": [
+      15.136018192660343,
+      -0.8366679709430046
     ]
   },
   {
@@ -3185,7 +3996,8 @@
     "area": 2511,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "RO",
@@ -3202,6 +4014,12 @@
     "area": 238391,
     "languages": [
       "Romanian"
+    ],
+    "isoNumeric": "642",
+    "locatable": true,
+    "repPoint": [
+      24.954075321067698,
+      45.853379502003186
     ]
   },
   {
@@ -3219,6 +4037,12 @@
     "area": 17098246,
     "languages": [
       "Russian"
+    ],
+    "isoNumeric": "643",
+    "locatable": true,
+    "repPoint": [
+      95.71822671234409,
+      65.94290401582869
     ]
   },
   {
@@ -3238,6 +4062,12 @@
       "English",
       "French",
       "Kinyarwanda"
+    ],
+    "isoNumeric": "646",
+    "locatable": true,
+    "repPoint": [
+      29.918680768530237,
+      -2.013708798309977
     ]
   },
   {
@@ -3255,7 +4085,8 @@
     "area": 21,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SH",
@@ -3271,7 +4102,8 @@
     "area": 394,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "KN",
@@ -3290,7 +4122,8 @@
     "area": 261,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "LC",
@@ -3308,7 +4141,8 @@
     "area": 616,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "MF",
@@ -3325,7 +4159,8 @@
     "area": 53,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "PM",
@@ -3342,7 +4177,8 @@
     "area": 242,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "VC",
@@ -3359,7 +4195,8 @@
     "area": 389,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "WS",
@@ -3377,7 +4214,8 @@
     "languages": [
       "English",
       "Samoan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SM",
@@ -3393,7 +4231,8 @@
     "area": 61,
     "languages": [
       "Italian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "ST",
@@ -3411,7 +4250,8 @@
     "area": 964,
     "languages": [
       "Portuguese"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SA",
@@ -3427,6 +4267,12 @@
     "area": 2149690,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "682",
+    "locatable": true,
+    "repPoint": [
+      44.6413465470755,
+      24.089289274627884
     ]
   },
   {
@@ -3444,6 +4290,12 @@
     "area": 196722,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "686",
+    "locatable": true,
+    "repPoint": [
+      -14.505963735176858,
+      14.353596783110614
     ]
   },
   {
@@ -3462,6 +4314,12 @@
     "area": 77589,
     "languages": [
       "Serbian"
+    ],
+    "isoNumeric": "688",
+    "locatable": true,
+    "repPoint": [
+      20.836941524209074,
+      44.223248914807826
     ]
   },
   {
@@ -3483,7 +4341,8 @@
       "Seychellois Creole",
       "English",
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SL",
@@ -3500,6 +4359,12 @@
     "area": 71740,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "694",
+    "locatable": true,
+    "repPoint": [
+      -11.795383449912269,
+      8.529896051741154
     ]
   },
   {
@@ -3519,7 +4384,8 @@
       "Chinese",
       "Malay",
       "Tamil"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SX",
@@ -3538,7 +4404,8 @@
       "English",
       "French",
       "Dutch"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SK",
@@ -3555,6 +4422,12 @@
     "area": 49037,
     "languages": [
       "Slovak"
+    ],
+    "isoNumeric": "703",
+    "locatable": true,
+    "repPoint": [
+      19.497522406155014,
+      48.73326194063438
     ]
   },
   {
@@ -3572,6 +4445,12 @@
     "area": 20273,
     "languages": [
       "Slovene"
+    ],
+    "isoNumeric": "705",
+    "locatable": true,
+    "repPoint": [
+      14.934228566517884,
+      46.1259173387723
     ]
   },
   {
@@ -3590,6 +4469,12 @@
     "area": 28896,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "090",
+    "locatable": true,
+    "repPoint": [
+      159.10318467034074,
+      -7.902299773346313
     ]
   },
   {
@@ -3607,6 +4492,12 @@
     "languages": [
       "Arabic",
       "Somali"
+    ],
+    "isoNumeric": "706",
+    "locatable": true,
+    "repPoint": [
+      45.69948397150597,
+      4.7414834362730165
     ]
   },
   {
@@ -3637,6 +4528,12 @@
       "Venda",
       "Xhosa",
       "Zulu"
+    ],
+    "isoNumeric": "710",
+    "locatable": true,
+    "repPoint": [
+      25.15811660181329,
+      -28.92325013043896
     ]
   },
   {
@@ -3650,7 +4547,8 @@
     "area": 3903,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "KR",
@@ -3668,6 +4566,12 @@
     "area": 100210,
     "languages": [
       "Korean"
+    ],
+    "isoNumeric": "410",
+    "locatable": true,
+    "repPoint": [
+      127.81993152429597,
+      36.418657448570634
     ]
   },
   {
@@ -3688,6 +4592,12 @@
     "area": 619745,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "728",
+    "locatable": true,
+    "repPoint": [
+      30.2019852488415,
+      7.293085433973481
     ]
   },
   {
@@ -3707,6 +4617,12 @@
       "Catalan",
       "Basque",
       "Galician"
+    ],
+    "isoNumeric": "724",
+    "locatable": true,
+    "repPoint": [
+      -3.624233445258782,
+      40.3207005485303
     ]
   },
   {
@@ -3726,6 +4642,12 @@
     "languages": [
       "Sinhala",
       "Tamil"
+    ],
+    "isoNumeric": "144",
+    "locatable": true,
+    "repPoint": [
+      80.66790964699014,
+      7.699504106505523
     ]
   },
   {
@@ -3745,6 +4667,12 @@
     "languages": [
       "Arabic",
       "English"
+    ],
+    "isoNumeric": "729",
+    "locatable": true,
+    "repPoint": [
+      29.830622747652377,
+      15.971614772036359
     ]
   },
   {
@@ -3763,6 +4691,12 @@
     "area": 163820,
     "languages": [
       "Dutch"
+    ],
+    "isoNumeric": "740",
+    "locatable": true,
+    "repPoint": [
+      -55.911461729234276,
+      4.119699529742696
     ]
   },
   {
@@ -3780,7 +4714,8 @@
     "area": 61399,
     "languages": [
       "Norwegian"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "SE",
@@ -3796,6 +4731,12 @@
     "area": 450295,
     "languages": [
       "Swedish"
+    ],
+    "isoNumeric": "752",
+    "locatable": true,
+    "repPoint": [
+      16.109057778672746,
+      62.41852307231613
     ]
   },
   {
@@ -3815,6 +4756,12 @@
       "Swiss German",
       "Italian",
       "Romansh"
+    ],
+    "isoNumeric": "756",
+    "locatable": true,
+    "repPoint": [
+      8.115759061149506,
+      46.792820016552355
     ]
   },
   {
@@ -3833,6 +4780,12 @@
     "area": 185180,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "760",
+    "locatable": true,
+    "repPoint": [
+      38.52344399319117,
+      35.00851139130995
     ]
   },
   {
@@ -3850,6 +4803,12 @@
     "area": 36197,
     "languages": [
       "Chinese"
+    ],
+    "isoNumeric": "158",
+    "locatable": true,
+    "repPoint": [
+      120.97155366687659,
+      23.73902040290787
     ]
   },
   {
@@ -3869,6 +4828,12 @@
     "languages": [
       "Russian",
       "Tajik"
+    ],
+    "isoNumeric": "762",
+    "locatable": true,
+    "repPoint": [
+      71.04768548480305,
+      38.58915974006629
     ]
   },
   {
@@ -3888,6 +4853,12 @@
     "languages": [
       "English",
       "Swahili"
+    ],
+    "isoNumeric": "834",
+    "locatable": true,
+    "repPoint": [
+      34.74173041609096,
+      -6.250659245687695
     ]
   },
   {
@@ -3905,6 +4876,12 @@
     "area": 513120,
     "languages": [
       "Thai"
+    ],
+    "isoNumeric": "764",
+    "locatable": true,
+    "repPoint": [
+      101.00248599581624,
+      14.980675302013047
     ]
   },
   {
@@ -3924,6 +4901,12 @@
     "languages": [
       "Portuguese",
       "Tetum"
+    ],
+    "isoNumeric": "626",
+    "locatable": true,
+    "repPoint": [
+      125.96733709201654,
+      -8.767879046921914
     ]
   },
   {
@@ -3942,6 +4925,12 @@
     "area": 56785,
     "languages": [
       "French"
+    ],
+    "isoNumeric": "768",
+    "locatable": true,
+    "repPoint": [
+      0.9981293836693488,
+      8.434634819184804
     ]
   },
   {
@@ -3961,7 +4950,8 @@
       "English",
       "Samoan",
       "Tokelauan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "TO",
@@ -3978,7 +4968,8 @@
     "languages": [
       "English",
       "Tongan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "TT",
@@ -3995,6 +4986,12 @@
     "area": 5130,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "780",
+    "locatable": true,
+    "repPoint": [
+      -61.33143748403888,
+      10.428471974301427
     ]
   },
   {
@@ -4011,6 +5008,12 @@
     "area": 163610,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "788",
+    "locatable": true,
+    "repPoint": [
+      9.538671404378636,
+      34.143848258453716
     ]
   },
   {
@@ -4027,6 +5030,12 @@
     "area": 783562,
     "languages": [
       "Turkish"
+    ],
+    "isoNumeric": "792",
+    "locatable": true,
+    "repPoint": [
+      35.374727112733375,
+      39.06346108014232
     ]
   },
   {
@@ -4045,6 +5054,12 @@
     "languages": [
       "Russian",
       "Turkmen"
+    ],
+    "isoNumeric": "795",
+    "locatable": true,
+    "repPoint": [
+      59.3484276577152,
+      39.10215746689576
     ]
   },
   {
@@ -4061,7 +5076,8 @@
     "area": 948,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "TV",
@@ -4079,7 +5095,8 @@
     "languages": [
       "English",
       "Tuvaluan"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "UG",
@@ -4098,6 +5115,12 @@
     "languages": [
       "English",
       "Swahili"
+    ],
+    "isoNumeric": "800",
+    "locatable": true,
+    "repPoint": [
+      32.3574068878029,
+      1.2950906449111175
     ]
   },
   {
@@ -4114,6 +5137,12 @@
     "area": 603550,
     "languages": [
       "Ukrainian"
+    ],
+    "isoNumeric": "804",
+    "locatable": true,
+    "repPoint": [
+      31.292438527598282,
+      49.18660967080822
     ]
   },
   {
@@ -4132,6 +5161,12 @@
     "area": 83600,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "784",
+    "locatable": true,
+    "repPoint": [
+      54.20044722922346,
+      23.871010109259696
     ]
   },
   {
@@ -4149,6 +5184,12 @@
     "area": 244376,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "826",
+    "locatable": true,
+    "repPoint": [
+      -2.5661487333185735,
+      53.76886141389525
     ]
   },
   {
@@ -4166,6 +5207,12 @@
     "area": 9525067,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "840",
+    "locatable": true,
+    "repPoint": [
+      -98.7342556715114,
+      39.86756181510292
     ]
   },
   {
@@ -4179,7 +5226,8 @@
     "area": 34.2,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "VI",
@@ -4196,7 +5244,8 @@
     "area": 347,
     "languages": [
       "English"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "UY",
@@ -4213,6 +5262,12 @@
     "area": 181034,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "858",
+    "locatable": true,
+    "repPoint": [
+      -56.0098770401033,
+      -32.77378565042608
     ]
   },
   {
@@ -4232,6 +5287,12 @@
     "languages": [
       "Russian",
       "Uzbek"
+    ],
+    "isoNumeric": "860",
+    "locatable": true,
+    "repPoint": [
+      63.36503414799328,
+      41.77113926946658
     ]
   },
   {
@@ -4252,6 +5313,12 @@
       "Bislama",
       "English",
       "French"
+    ],
+    "isoNumeric": "548",
+    "locatable": true,
+    "repPoint": [
+      166.90752023276573,
+      -15.223630714108987
     ]
   },
   {
@@ -4269,7 +5336,8 @@
     "languages": [
       "Italian",
       "Latin"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "VE",
@@ -4287,6 +5355,12 @@
     "area": 916445,
     "languages": [
       "Spanish"
+    ],
+    "isoNumeric": "862",
+    "locatable": true,
+    "repPoint": [
+      -66.15319386889263,
+      7.160800541498007
     ]
   },
   {
@@ -4303,6 +5377,12 @@
     "area": 331212,
     "languages": [
       "Vietnamese"
+    ],
+    "isoNumeric": "704",
+    "locatable": true,
+    "repPoint": [
+      106.33291978713162,
+      16.55555147497658
     ]
   },
   {
@@ -4320,7 +5400,8 @@
     "area": 142,
     "languages": [
       "French"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "EH",
@@ -4340,7 +5421,8 @@
       "Berber",
       "Hassaniya",
       "Spanish"
-    ]
+    ],
+    "locatable": false
   },
   {
     "code": "YE",
@@ -4357,6 +5439,12 @@
     "area": 527968,
     "languages": [
       "Arabic"
+    ],
+    "isoNumeric": "887",
+    "locatable": true,
+    "repPoint": [
+      47.515104517608435,
+      15.922142685237882
     ]
   },
   {
@@ -4375,6 +5463,12 @@
     "area": 752612,
     "languages": [
       "English"
+    ],
+    "isoNumeric": "894",
+    "locatable": true,
+    "repPoint": [
+      27.76132099552871,
+      -13.393024396329839
     ]
   },
   {
@@ -4408,6 +5502,12 @@
       "Venda",
       "Xhosa",
       "Zimbabwean Sign Language"
+    ],
+    "isoNumeric": "716",
+    "locatable": true,
+    "repPoint": [
+      29.78858348282732,
+      -18.90027357278032
     ]
   }
 ]

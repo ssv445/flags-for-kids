@@ -52,7 +52,7 @@ interface IsoLocatable {
 async function main() {
   const topoPath = path.join(process.cwd(), "public/data/countries-110m.json");
   const topo = JSON.parse(fs.readFileSync(topoPath, "utf-8"));
-  const fc = feature(topo, topo.objects.countries) as FeatureCollection<Polygon | MultiPolygon>;
+  const fc = feature(topo, topo.objects.countries) as unknown as FeatureCollection<Polygon | MultiPolygon>;
 
   const out: Record<string, IsoLocatable> = {};
 

@@ -45,27 +45,28 @@ export function Slideshow({ flags }: SlideshowProps) {
   }, []);
 
   const goToNext = useCallback(() => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
     setDirection(1);
     setCurrentIndex((prev) => (prev + 1) % flags.length);
+    setPhase("guessing");
+    setSecondsLeft(SLIDESHOW_GUESS_SECONDS);
   }, [flags.length]);
 
   const goToPrev = useCallback(() => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
     setDirection(-1);
     setCurrentIndex((prev) => (prev - 1 + flags.length) % flags.length);
+    setPhase("guessing");
+    setSecondsLeft(SLIDESHOW_GUESS_SECONDS);
   }, [flags.length]);
 
   const reveal = useCallback(() => {
     setPhase("revealed");
   }, []);
-
-  // Reset phase + countdown on flag change
-  useEffect(() => {
-    setPhase("guessing");
-    setSecondsLeft(SLIDESHOW_GUESS_SECONDS);
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      window.speechSynthesis.cancel();
-    }
-  }, [currentIndex]);
 
   // Guess countdown
   useEffect(() => {

@@ -1,4 +1,5 @@
 import { Flag, FilterState, FILTER_COLORS } from "./types";
+import { LOCATE_FLAGS_PER_ROUND, LOCATE_TIER_PICK, LOCATE_TIER_BOUNDS } from "./constants";
 
 // Load flags from static JSON
 export async function loadFlags(): Promise<Flag[]> {
@@ -120,4 +121,41 @@ export function getFlagDescription(flag: Flag): string {
     ? `with ${flag.colorCount} color${flag.colorCount > 1 ? "s" : ""}`
     : "";
   return `The flag of ${flag.name}, located in ${flag.continent}, ${colorNames}. Capital: ${flag.capital}.`;
+}
+
+/**
+ * Build a round of LOCATE_FLAGS_PER_ROUND flags, sampled from popularity tiers
+ * (5 popular / 3 medium / 2 obscure by population) and sorted population-desc
+ * so the most familiar flag is shown first.
+ *
+ * Pool is restricted to flags with `locatable: true` and a `population` value.
+ */
+export function getLocateRound(flags: Flag[]): Flag[] {
+  const pool = flags.filter((f) => f.locatable && typeof f.population === "number" && f.population > 0);
+  const byPop = [...pool].sort((a, b) => (b.population ?? 0) - (a.population ?? 0));
+
+  const popular = byPop.slice(0, LOCATE_TIER_BOUNDS.popularTopN);
+  const medium  = byPop.slice(LOCATE_TIER_BOUNDS.popularTopN, LOCATE_TIER_BOUNDS.popularTopN + LOCATE_TIER_BOUNDS.mediumNextN);
+  const obscure = byPop.slice(LOCATE_TIER_BOUNDS.popularTopN + LOCATE_TIER_BOUNDS.mediumNextN);
+
+  const pick = (arr: Flag[], n: number): Flag[] => {
+    const shuffled = [...arr].sort(() => Math.random() - 0.5);
+    return shuffled.slice(0, Math.min(n, arr.length));
+  };
+
+  const round: Flag[] = [
+    ...pick(popular, LOCATE_TIER_PICK.popular),
+    ...pick(medium, LOCATE_TIER_PICK.medium),
+    ...pick(obscure, LOCATE_TIER_PICK.obscure),
+  ];
+
+  // If a tier was undersized, top up from any remaining pool
+  if (round.length < LOCATE_FLAGS_PER_ROUND) {
+    const used = new Set(round.map((f) => f.code));
+    const fillers = byPop.filter((f) => !used.has(f.code)).slice(0, LOCATE_FLAGS_PER_ROUND - round.length);
+    round.push(...fillers);
+  }
+
+  // Sort the final round by population descending — familiar first
+  return round.slice(0, LOCATE_FLAGS_PER_ROUND).sort((a, b) => (b.population ?? 0) - (a.population ?? 0));
 }

@@ -6,6 +6,7 @@ import { filterFlags, sortFlagsAlphabetically } from "@/lib/flags";
 import { FlagGrid } from "@/components/FlagGrid";
 import { SearchBox } from "@/components/SearchBox";
 import { motion, AnimatePresence } from "framer-motion";
+import Link from "next/link";
 
 export default function HomePage() {
   const [flags, setFlags] = useState<Flag[]>([]);
@@ -97,10 +98,42 @@ export default function HomePage() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-base md:text-lg text-white/90 mb-6"
+            className="text-base md:text-lg text-white/90 mb-5"
           >
             {filteredFlags.length} of {flags.length} flags
           </motion.p>
+
+          {/* Play modes */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.25 }}
+            className="flex flex-wrap items-stretch justify-center gap-3 mb-6"
+          >
+            <Link
+              href="/slideshow"
+              className="group flex items-center gap-3 bg-white/95 hover:bg-white text-dark rounded-2xl px-4 py-3 shadow-lg active:scale-[0.98] transition min-w-[160px]"
+            >
+              <span className="text-2xl">🎬</span>
+              <span className="text-left">
+                <span className="block font-display font-bold text-base leading-tight">Slideshow</span>
+                <span className="block text-xs text-gray-500 leading-tight">Guess the flag</span>
+              </span>
+            </Link>
+            <Link
+              href="/locate"
+              className="group relative flex items-center gap-3 bg-white text-dark rounded-2xl px-4 py-3 shadow-lg active:scale-[0.98] transition min-w-[160px]"
+            >
+              <span className="absolute -top-2 -right-2 bg-coral text-white text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full shadow">
+                New
+              </span>
+              <span className="text-2xl">🌍</span>
+              <span className="text-left">
+                <span className="block font-display font-bold text-base leading-tight">Locate</span>
+                <span className="block text-xs text-gray-500 leading-tight">Find on the globe</span>
+              </span>
+            </Link>
+          </motion.div>
 
           {/* Search */}
           <motion.div

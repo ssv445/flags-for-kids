@@ -162,6 +162,24 @@ body {
   background: linear-gradient(135deg, #FF9F43 0%, #FF6B6B 100%);
 }
 
+/* Locate game — full-viewport, hide site header, lock scroll */
+body.locate-active {
+  overflow: hidden;
+  height: 100dvh;
+}
+body.locate-active > header {
+  display: none;
+}
+body.locate-active > main {
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom radial gradient class used by LocateGame */
+.bg-gradient-radial {
+  background-image: radial-gradient(circle at 50% 40%, var(--tw-gradient-from), var(--tw-gradient-to));
+}
+
 /* Dark mode transitions */
 .dark-transition {
   transition: background-color 0.3s ease, color 0.3s ease;

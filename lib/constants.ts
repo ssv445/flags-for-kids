@@ -18,6 +18,8 @@ export const THEME = {
 
 // Animation settings
 export const SLIDESHOW_AUTO_INTERVAL = 3000; // 3 seconds
+export const SLIDESHOW_GUESS_SECONDS = 30; // countdown before reveal
+export const SLIDESHOW_REVEAL_MS = 5000; // hold after reveal before next
 export const SEARCH_DEBOUNCE_MS = 150;
 
 // Grid settings

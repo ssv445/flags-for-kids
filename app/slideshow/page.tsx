@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Flag } from "@/lib/types";
-import { sortFlagsAlphabetically } from "@/lib/flags";
+import { getRandomFlags } from "@/lib/flags";
 import { Slideshow } from "@/components/Slideshow";
 
 export default function SlideshowPage() {
@@ -13,7 +13,8 @@ export default function SlideshowPage() {
     async function loadData() {
       try {
         const data = await import("@/data/flags.json");
-        setFlags(sortFlagsAlphabetically(data.default as Flag[]));
+        const all = data.default as Flag[];
+        setFlags(getRandomFlags(all, all.length));
       } catch (error) {
         console.error("Failed to load flags:", error);
       } finally {
